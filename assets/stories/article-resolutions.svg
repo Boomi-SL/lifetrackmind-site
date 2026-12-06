@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A January calendar, a dashed loop of restarts, and a person climbing small steps toward a flag">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="218" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F3EFE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="90" y="190" width="200" height="230" rx="14" fill="#FFFFFF" stroke-width="5"/><rect x="90" y="190" width="200" height="56" rx="14" fill="#B8872A" stroke-width="5"/>
+<text x="190" y="228" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="700" fill="#12302E" stroke="none">JAN</text><text x="190" y="350" text-anchor="middle" font-family="Manrope, sans-serif" font-size="96" font-weight="700" fill="#12302E" stroke="none">1</text>
+<path d="M420 560c-90-10-110-150 0-170s130 120 40 150" stroke="#9AA7A4" stroke-width="5" stroke-dasharray="12 12"/><path d="M455 534l14 18-24 6" stroke="#9AA7A4" stroke-width="5"/>
+<rect x="600" y="590" width="130" height="60" fill="#E5DCC8" stroke-width="5"/>
+<rect x="730" y="530" width="130" height="120" fill="#D8CDBA" stroke-width="5"/>
+<rect x="860" y="470" width="130" height="180" fill="#C9D9D2" stroke-width="5"/>
+<rect x="990" y="410" width="130" height="240" fill="#B8CCC4" stroke-width="5"/>
+<path d="M1090 410V290" stroke-width="5"/><path d="M1090 290l70 22-70 22z" fill="#0F4C4A" stroke-width="4"/>
+<g transform="translate(795 530) scale(0.85 0.85)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q42.0 -179.0 80 -150"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(1160 260) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>
