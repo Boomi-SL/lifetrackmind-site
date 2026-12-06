@@ -337,3 +337,16 @@ html{scroll-behavior:smooth}
 .calm-next{margin:4px 0 0;font-weight:600;color:#0F4C4A;max-width:420px}
 .breathe-clear{padding:0;min-height:0;font-size:inherit}
 @media (prefers-reduced-motion:reduce){.calm-step.is-new .calm-mark{animation:none}}
+
+/* Printables */
+.prose .printable-list{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:24px}
+.prose .printable-list li{margin:0}
+.printable-card{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start;background:#FFFFFF;border:1px solid #DCE5DE;border-radius:24px;padding:20px}
+.printable-thumb img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 10px 26px rgba(18,48,46,.16)}
+.printable-body{display:flex;flex-direction:column;gap:8px}
+.printable-body h2{margin:0!important;font-size:22px!important}
+.printable-body p{margin:0!important}
+.printable-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:6px!important}
+.btn-print{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0F4C4A;color:#FAF7EF!important;font-weight:600;text-decoration:none}
+.btn-print:hover{background:#12302E}
+@media (max-width:560px){.printable-card{grid-template-columns:1fr}.printable-thumb{max-width:220px}}

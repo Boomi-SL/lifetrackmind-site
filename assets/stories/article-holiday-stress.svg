@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A stressed person balancing a wobbly tower of gifts, then the same person relaxed beside one gift and a warm drink">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="221" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#EFF2EE" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="210" y="250" width="120" height="50" rx="6" fill="#E3B955" stroke-width="5"/><path d="M270 250v50" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="194" y="198" width="120" height="50" rx="6" fill="#C96F53" stroke-width="5"/><path d="M254 198v50" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="224" y="146" width="120" height="50" rx="6" fill="#9DBBAD" stroke-width="5"/><path d="M284 146v50" stroke="#FFFFFF" stroke-width="6"/>
+<rect x="204" y="94" width="120" height="50" rx="6" fill="#E3B955" stroke-width="5"/><path d="M264 94v50" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M370 120L400 100" stroke="#7C8C89" stroke-width="4"/><path d="M370 170L406 166" stroke="#7C8C89" stroke-width="4"/><path d="M160 130L130 110" stroke="#7C8C89" stroke-width="4"/>
+<g transform="translate(270 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#D8CDBA"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -262c8-8 22-8 30 0"/><path d="M-44 -228Q-47.0 -264.0 -50 -300"/><path d="M44 -228Q47.0 -264.0 50 -300"/></g>
+<path d="M500 420c60-40 120-40 180 0" stroke="#B8872A" stroke-width="5" stroke-dasharray="6 14"/><path d="M666 404l18 18-24 8" stroke="#B8872A" stroke-width="5"/>
+<rect x="900" y="580" width="90" height="70" rx="6" fill="#E3B955" stroke-width="5"/><path d="M945 580v70M900 610h90" stroke="#FFFFFF" stroke-width="6"/><path d="M925 580c0-26 40-26 20 0c-20-26 20-26 20 0" stroke-width="4"/>
+<rect x="990" y="574" width="110" height="12" rx="4" fill="#D8CDBA" stroke-width="4"/><path d="M1002 586V650M1088 586V650" stroke-width="5"/>
+<path d="M1010 500h56v60a14 14 0 0 1-14 14h-28a14 14 0 0 1-14-14z" fill="#FFFFFF" stroke-width="5"/><path d="M1066 514c22 0 22 30 0 30" stroke-width="5"/><path d="M1026 464c-8-12 8-18 0-30M1048 464c-8-12 8-18 0-30" stroke="#9AA7A4" stroke-width="4"/>
+<g transform="translate(830 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q52.0 -169.0 60 -110"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(1120 230) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(760 210) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>
