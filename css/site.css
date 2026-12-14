@@ -350,3 +350,7 @@ html{scroll-behavior:smooth}
 .btn-print{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#0F4C4A;color:#FAF7EF!important;font-weight:600;text-decoration:none}
 .btn-print:hover{background:#12302E}
 @media (max-width:560px){.printable-card{grid-template-columns:1fr}.printable-thumb{max-width:220px}}
+
+/* Tales */
+.story-fig.sq{max-width:420px;margin-left:auto;margin-right:auto;background:#211A16}
+.story-credit{margin:6px 0 0;font-size:15px;color:#4B625F;font-style:italic}
