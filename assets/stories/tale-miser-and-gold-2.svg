@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="At sunrise a neighbor holds up a plain stone to an old man crying over an empty hole">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="439" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F4EEE2" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<path d="M520 650c0-50 160-50 160 0" fill="#7E6A4C" stroke-width="5"/>
+<g transform="translate(420 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8A99A"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -262c8-8 22-8 30 0"/><path d="M-44 -228Q-62.0 -244.0 -80 -260"/><path d="M44 -228Q62.0 -244.0 80 -260"/></g>
+<g transform="translate(420 650) scale(1 1)"><path d="M-40-300c20-16 60-16 80 0" stroke="#FFFFFF" stroke-width="10"/></g>
+<path d="M400 380c-10 14-10 24 0 26s10-12 0-26z" fill="#A9CFDA" stroke="#7FAEBB" stroke-width="4"/>
+<path d="M440 390c-10 14-10 24 0 26s10-12 0-26z" fill="#A9CFDA" stroke="#7FAEBB" stroke-width="4"/>
+<g transform="translate(820 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C5D9CE"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-28 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-92.0 -224.0 -120 -230"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<ellipse cx="700" cy="404" rx="34" ry="24" fill="#B9B3A8" stroke-width="5"/>
+<path d="M980 650a100 100 0 0 1 200 0z" fill="#F6E3B8" stroke="none"/>
+</g>
+</svg>

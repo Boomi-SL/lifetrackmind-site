@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A young woman with very long hair holds scissors next to a few coins and a small Christmas tree">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="412" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F4EEE4" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<g transform="translate(380 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#E9B7B0"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M2 -266h26"/><path d="M44 -228Q87.0 -184.0 110 -150"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(380 650) scale(1 1)"><path d="M-40-300c-20 40-20 200 10 290M40-300c20 40 20 200-10 290" stroke="#7A5638" stroke-width="16" fill="none"/></g>
+<path d="M500 470l40-30m-40 0l40 30" stroke="#9AA7A4" stroke-width="6"/><circle cx="494" cy="436" r="9" stroke-width="4"/><circle cx="494" cy="474" r="9" stroke-width="4"/>
+<ellipse cx="720" cy="650" rx="30" ry="10" fill="#F0D58A" stroke="#B8872A" stroke-width="4"/><ellipse cx="720" cy="636" rx="30" ry="10" fill="#F0D58A" stroke="#B8872A" stroke-width="4"/>
+<text x="720" y="540" text-anchor="middle" font-family="Manrope, sans-serif" font-size="30" font-weight="800" fill="#B8872A" stroke="none">$1.87</text>
+<path d="M980 350l-90 120h40l-70 90h45l-60 80h270l-60-80h45l-70-90h40z" fill="#9DBB9A" stroke-width="5"/><path d="M966 640h28v10h-28z" fill="#9A7B4F" stroke-width="4"/><g transform="translate(980 340) scale(0.8 0.8)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g><circle cx="950" cy="480" r="9" fill="#F2CF63" stroke-width="3"/><circle cx="1020" cy="530" r="9" fill="#E9B7B0" stroke-width="3"/><circle cx="930" cy="570" r="9" fill="#E9B7B0" stroke-width="3"/><circle cx="1040" cy="600" r="9" fill="#F2CF63" stroke-width="3"/><circle cx="980" cy="420" r="9" fill="#E9B7B0" stroke-width="3"/>
+</g>
+</svg>

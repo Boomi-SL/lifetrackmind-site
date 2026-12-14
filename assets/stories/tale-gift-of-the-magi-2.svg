@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A husband and wife swap small gifts beside a Christmas tree, with a heart above them">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="415" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F4EEE4" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<path d="M160 350l-90 120h40l-70 90h45l-60 80h270l-60-80h45l-70-90h40z" fill="#9DBB9A" stroke-width="5"/><path d="M146 640h28v10h-28z" fill="#9A7B4F" stroke-width="4"/><g transform="translate(160 340) scale(0.8 0.8)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g><circle cx="130" cy="480" r="9" fill="#F2CF63" stroke-width="3"/><circle cx="200" cy="530" r="9" fill="#E9B7B0" stroke-width="3"/><circle cx="110" cy="570" r="9" fill="#E9B7B0" stroke-width="3"/><circle cx="220" cy="600" r="9" fill="#F2CF63" stroke-width="3"/><circle cx="160" cy="420" r="9" fill="#E9B7B0" stroke-width="3"/>
+<g transform="translate(480 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#E9B7B0"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q57.0 -179.0 90 -140"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(720 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-28 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-57.0 -179.0 -90 -140"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<rect x="545.0" y="463.0" width="60" height="42.0" rx="6" fill="#F2CF63" stroke-width="5"/><path d="M575 463.0v42.0M545.0 481.0h60" stroke="#B8872A" stroke-width="6"/><path d="M575 463.0c-20-26-40-10-20 0M575 463.0c20-26 40-10 20 0" stroke-width="4"/>
+<rect x="598.0" y="463.0" width="60" height="42.0" rx="6" fill="#E9B7B0" stroke-width="5"/><path d="M628 463.0v42.0M598.0 481.0h60" stroke="#B8872A" stroke-width="6"/><path d="M628 463.0c-20-26-40-10-20 0M628 463.0c20-26 40-10 20 0" stroke-width="4"/>
+<path d="M560 430c10-20 30-20 40 0" stroke="#B8872A" stroke-width="5" stroke-dasharray="4 8"/>
+<path d="M600 250c-20-30-60-10-40 20l40 40 40-40c20-30-20-50-40-20z" fill="#E9B7B0" stroke-width="4"/>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A sick young woman in bed counts the last leaves on a vine outside her window">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="418" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#EEF0EC" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="620" y="160" width="320" height="300" rx="8" fill="#EAF3F5" stroke-width="6"/><path d="M780.0 160v300M620 310.0h320" stroke-width="5"/>
+<rect x="650" y="190" width="260" height="240" fill="#D9A78C" stroke-width="5"/><path d="M650 230H910" stroke="#B98A70" stroke-width="3"/><path d="M650 270H910" stroke="#B98A70" stroke-width="3"/><path d="M650 310H910" stroke="#B98A70" stroke-width="3"/><path d="M650 350H910" stroke="#B98A70" stroke-width="3"/><path d="M650 390H910" stroke="#B98A70" stroke-width="3"/><path d="M650 190v40" stroke="#B98A70" stroke-width="3"/><path d="M730 190v40" stroke="#B98A70" stroke-width="3"/><path d="M810 190v40" stroke="#B98A70" stroke-width="3"/><path d="M890 190v40" stroke="#B98A70" stroke-width="3"/><path d="M690 230v40" stroke="#B98A70" stroke-width="3"/><path d="M770 230v40" stroke="#B98A70" stroke-width="3"/><path d="M850 230v40" stroke="#B98A70" stroke-width="3"/><path d="M650 270v40" stroke="#B98A70" stroke-width="3"/><path d="M730 270v40" stroke="#B98A70" stroke-width="3"/><path d="M810 270v40" stroke="#B98A70" stroke-width="3"/><path d="M890 270v40" stroke="#B98A70" stroke-width="3"/><path d="M690 310v40" stroke="#B98A70" stroke-width="3"/><path d="M770 310v40" stroke="#B98A70" stroke-width="3"/><path d="M850 310v40" stroke="#B98A70" stroke-width="3"/><path d="M650 350v40" stroke="#B98A70" stroke-width="3"/><path d="M730 350v40" stroke="#B98A70" stroke-width="3"/><path d="M810 350v40" stroke="#B98A70" stroke-width="3"/><path d="M890 350v40" stroke="#B98A70" stroke-width="3"/><path d="M690 390v40" stroke="#B98A70" stroke-width="3"/><path d="M770 390v40" stroke="#B98A70" stroke-width="3"/><path d="M850 390v40" stroke="#B98A70" stroke-width="3"/>
+<path d="M700 430c20-80 80-120 60-230" stroke="#7E6A4C" stroke-width="5" fill="none"/>
+<g transform="translate(760 260) rotate(-20) scale(0.7)"><path d="M0 0c20-30 50-30 60 0-20 24-44 24-60 0z" fill="#9DBB6E" stroke-width="4"/><path d="M0 0h52" stroke-width="2"/></g>
+<g transform="translate(720 330) rotate(30) scale(0.7)"><path d="M0 0c20-30 50-30 60 0-20 24-44 24-60 0z" fill="#C9B26E" stroke-width="4"/><path d="M0 0h52" stroke-width="2"/></g>
+<g transform="translate(820 560) rotate(60) scale(0.6)"><path d="M0 0c20-30 50-30 60 0-20 24-44 24-60 0z" fill="#C9B26E" stroke-width="4"/><path d="M0 0h52" stroke-width="2"/></g>
+<g transform="translate(880 610) rotate(-30) scale(0.6)"><path d="M0 0c20-30 50-30 60 0-20 24-44 24-60 0z" fill="#B99A5E" stroke-width="4"/><path d="M0 0h52" stroke-width="2"/></g>
+<path d="M140 650v-150M560 650v-90"/><path d="M140 590h420"/>
+<path d="M140 540h420v50h-420z" fill="#FAF7EF"/>
+<g transform="translate(250 530) scale(0.8 0.8)"><circle cx="0" cy="-30" r="44" fill="#F3E3CF" stroke-width="5"/><path d="M-14-36h4M14-36h4M-10-14c8-4 14-4 20 0" stroke-width="4"/></g>
+<text x="440" y="330" font-family="Manrope, sans-serif" font-size="40" font-weight="800" fill="#B8872A" stroke="none">3… 2…</text>
+</g>
+</svg>

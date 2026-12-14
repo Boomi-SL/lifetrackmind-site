@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A wolf comes for the sheep at dusk while the boy shouts and the village houses stay shut">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="445" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#E7E4EA" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<path d="M40 650C140 260 540 260 640 650z" fill="#DCE6CF" stroke-width="5"/>
+<g transform="translate(300 560) scale(0.9 0.9)"><path d="M-80-40c20-30 100-30 120 0l40-30 4 30c16 8 20 20 6 30l-40 4c-30 20-100 20-130-4z" fill="#8C96A0" stroke-width="5"/><path d="M-60 0v40M-20 4v36M20 4v36M50 0v40" stroke-width="7"/><path d="M-80-30c-30-10-40 10-40 20" stroke-width="5"/><circle cx="64" cy="-46" r="4" fill="#F2CF63" stroke="none"/></g>
+<g transform="translate(500 600) scale(-0.6 0.6)"><path d="M-24-10v24M18-10v24" stroke-width="6"/><circle cx="-30" cy="-40" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="0" cy="-52" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="30" cy="-40" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="-14" cy="-26" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="16" cy="-26" r="24" fill="#FFFFFF" stroke-width="4"/><ellipse cx="52" cy="-44" rx="18" ry="14" fill="#5B5248" stroke-width="4"/></g>
+<g transform="translate(130 610) scale(0.6 0.6)"><path d="M-24-10v24M18-10v24" stroke-width="6"/><circle cx="-30" cy="-40" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="0" cy="-52" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="30" cy="-40" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="-14" cy="-26" r="24" fill="#FFFFFF" stroke-width="4"/><circle cx="16" cy="-26" r="24" fill="#FFFFFF" stroke-width="4"/><ellipse cx="52" cy="-44" rx="18" ry="14" fill="#5B5248" stroke-width="4"/></g>
+<g transform="translate(470 420) scale(0.75 0.75)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C96F53"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -262c8-8 22-8 30 0"/><path d="M-44 -228Q-42.0 -264.0 -40 -300"/><path d="M44 -228Q42.0 -264.0 40 -300"/></g>
+<text x="470" y="130" text-anchor="middle" font-family="Manrope, sans-serif" font-size="40" font-weight="800" fill="#B8872A" stroke="none">WOLF!!</text>
+<path d="M750.0 650v-98.0l70.0-63.0 70.0 63.0v98.0z" fill="#EADFCB" stroke-width="5"/><rect x="802" y="590" width="36" height="60" fill="#9A7B4F" stroke-width="4"/>
+<path d="M940.0 650v-112.0l80.0-72.0 80.0 72.0v112.0z" fill="#EADFCB" stroke-width="5"/><rect x="1002" y="590" width="36" height="60" fill="#9A7B4F" stroke-width="4"/>
+<g transform="translate(920 330) scale(0.7 0.7)"><path d="M-18 -30c0-28 38-32 38-4c0 20-20 18-20 38M0 34v2" stroke="#B8872A" stroke-width="6"/></g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="The sun smiles warmly and the relaxed traveler carries his cloak over his arm">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="451" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F6F0E2" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<circle cx="300" cy="220" r="90" fill="#F6E3B8" stroke="none"/>
+<g transform="translate(300 220) scale(1 1)"><path d="M-24-10h8M16-10h8M-20 16c10 10 30 10 40 0" stroke-width="5"/></g>
+<g transform="translate(760 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#D8CDBA"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-28 -268c8 8 22 8 30 0"/><path d="M44 -228Q67.0 -174.0 70 -130"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<path d="M800.0 500.0c30 0 50 10 56 60l-30 6c-6-30-20-40-30-40z" fill="#C96F53" stroke-width="4"/>
+<g transform="translate(900 280) scale(0.6 0.6)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>

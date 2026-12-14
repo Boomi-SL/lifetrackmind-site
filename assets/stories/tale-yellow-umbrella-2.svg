@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A man in a patched coat tilts his umbrella over a little girl while his own shoulder gets wet">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="457" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#E6E9EC" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<g transform="translate(500 650) scale(0.6 0.6)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#F2CF63"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -268c8 8 22 8 30 0"/></g>
+<g transform="translate(700 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C9B28F"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-28 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-82.0 -264.0 -120 -300"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<rect x="666.0" y="450.0" width="22.0" height="20.0" fill="#C9B28F" stroke-width="3" transform="rotate(-8 676.0 460.0)"/><rect x="710.0" y="500.0" width="24.0" height="22.0" fill="#B8CCC4" stroke-width="3" transform="rotate(6 720.0 510.0)"/><path d="M670.0 454.0l4 4m6-6l4 4M714.0 504.0l4 4" stroke-width="2"/>
+<path d="M380 330c40-110 240-110 280 0z" fill="#F2CF63" stroke-width="5"/><path d="M520 250v80M580 332l-10 0" stroke-width="5"/><path d="M520 330L580 390" stroke-width="6"/>
+<path d="M740 420c-10 14-10 24 0 26s10-12 0-26z" fill="#A9CFDA" stroke="#7FAEBB" stroke-width="4"/>
+<path d="M760 460c-10 14-10 24 0 26s10-12 0-26z" fill="#A9CFDA" stroke="#7FAEBB" stroke-width="4"/>
+<path d="M690 380c-10 14-10 24 0 26s10-12 0-26z" fill="#A9CFDA" stroke="#7FAEBB" stroke-width="4"/>
+<path d="M1017 202l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M857 553l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M864 201l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M791 366l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M989 419l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1134 362l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M904 503l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M978 49l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M925 64l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M915 388l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1057 69l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M927 268l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M967 262l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1147 447l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M885 594l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M839 271l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1055 32l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M935 469l-8 22" stroke="#9DB7C2" stroke-width="3"/>
+<path d="M109 535l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M134 433l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M90 145l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M313 82l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M75 278l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M298 93l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M105 364l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M130 305l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M108 42l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M208 296l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M138 151l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M358 253l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M309 150l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M260 218l-8 22" stroke="#9DB7C2" stroke-width="3"/>
+<g transform="translate(260 260) scale(0.4 0.4)"><path d="M0 0c-40-60-110-40-90 10s70 20 90-10z" fill="#F2CF63" stroke-width="4"/><path d="M0 0c40-60 110-40 90 10s-70 20-90-10z" fill="#F2CF63" stroke-width="4"/><path d="M0 0c-30 20-70 60-40 70s40-40 40-70zM0 0c30 20 70 60 40 70s-40-40-40-70z" fill="#F6E3B8" stroke-width="4"/><path d="M0-14v60" stroke-width="7"/><path d="M0-14c-10-20-20-26-28-30M0-14c10-20 20-26 28-30" stroke-width="3"/></g>
+</g>
+</svg>
