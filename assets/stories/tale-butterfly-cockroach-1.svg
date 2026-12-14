@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A person raises a shoe over a cockroach while another person smiles at a butterfly">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="400" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F3EFE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<g transform="translate(250 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#D8CDBA"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M2 -266h26"/><path d="M44 -228Q87.0 -179.0 110 -140"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(320 440) scale(0.8 0.8)"><path d="M0 0h110c30 0 50 14 50 34v14H0z" fill="#6E6252" stroke-width="5"/><path d="M0 48h160" stroke-width="6"/></g>
+<path d="M330 520L330 560" stroke="#12302E" stroke-width="4"/><path d="M380 520L380 560" stroke="#12302E" stroke-width="4"/>
+<g transform="translate(370 634) scale(0.9 0.9)"><ellipse cx="0" cy="0" rx="46" ry="22" fill="#9A7458" stroke-width="4"/><circle cx="44" cy="-2" r="12" fill="#7E5C44" stroke-width="4"/><path d="M54-8c20-20 40-24 60-20M54 0c24-8 44-4 62 6M-20 18l-14 20M0 20l-4 24M20 18l12 20M-20-18l-14-18M20-18l12-18" stroke-width="3"/></g>
+<g transform="translate(870 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-28 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-92.0 -239.0 -100 -270"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<g transform="translate(760 330) scale(0.8 0.8)"><path d="M0 0c-40-60-110-40-90 10s70 20 90-10z" fill="#F2CF63" stroke-width="4"/><path d="M0 0c40-60 110-40 90 10s-70 20-90-10z" fill="#F2CF63" stroke-width="4"/><path d="M0 0c-30 20-70 60-40 70s40-40 40-70zM0 0c30 20 70 60 40 70s-40-40-40-70z" fill="#F6E3B8" stroke-width="4"/><path d="M0-14v60" stroke-width="7"/><path d="M0-14c-10-20-20-26-28-30M0-14c10-20 20-26 28-30" stroke-width="3"/></g>
+<g transform="translate(700 250) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(830 260) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>

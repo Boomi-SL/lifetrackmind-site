@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A little girl in a yellow raincoat waits outside a bakery while a man in a suit walks past looking at his phone">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="454" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#E6E9EC" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="80" y="200" width="320" height="450" fill="#EADFCB" stroke-width="5"/><text x="240" y="250" text-anchor="middle" font-family="Manrope, sans-serif" font-size="30" font-weight="800" fill="#12302E" stroke="none">BAKERY</text><rect x="130" y="300" width="220" height="160" rx="8" fill="#EAF3F5" stroke-width="6"/><path d="M240.0 300v160M130 380.0h220" stroke-width="5"/>
+<g transform="translate(500 650) scale(0.6 0.6)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#F2CF63"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M2 -266h26"/><path d="M-44 -228Q-42.0 -154.0 -40 -80"/><path d="M44 -228Q42.0 -154.0 40 -80"/></g>
+<rect x="478" y="560" width="44" height="40" rx="6" fill="#E2CFAE" stroke-width="4"/>
+<g transform="translate(820 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#5D6F86"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M2 -266h26"/><path d="M44 -228Q52.0 -199.0 60 -170"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g><path d="M820 432.0l-8 24 8 50 8-50z" fill="#B8872A" stroke-width="3"/>
+<rect x="868" y="440" width="24" height="40" rx="4" fill="#12302E" stroke-width="3"/>
+<path d="M257 535l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M356 433l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M182 145l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1073 82l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M122 278l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1015 93l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M242 364l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M342 305l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M253 42l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M654 296l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M375 151l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M506 528l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M301 430l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M437 81l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M466 114l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M447 450l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1121 38l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M661 455l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M905 541l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M565 110l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M611 398l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M800 522l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M977 459l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M936 84l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M293 113l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M772 466l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M998 64l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M550 287l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1109 267l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M748 305l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M349 512l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M419 80l-8 22" stroke="#9DB7C2" stroke-width="3"/>
+</g>
+</svg>

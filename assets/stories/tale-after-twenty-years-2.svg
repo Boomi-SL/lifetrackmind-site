@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A police officer hands a man in a hat a handwritten note in the rain">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="433" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#DDE3E6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<g transform="translate(420 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#8C8476"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/>
+<path d="M0 -262c8-8 22-8 30 0"/><path d="M44 -228Q67.0 -194.0 110 -170"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(420 650) scale(1 1)"><path d="M-50-300h100M-34-300c0-40 68-40 68 0" fill="#5B5248" stroke-width="5"/></g>
+<g transform="translate(720 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/>
+<path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#5D6F86"/>
+<circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/>
+<circle cx="-28" cy="-292" r="4" fill="#12302E"/><circle cx="2" cy="-292" r="4" fill="#12302E"/>
+<path d="M-26 -266h26"/><path d="M-44 -228Q-87.0 -194.0 -150 -170"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<g transform="translate(720 650) scale(1 1)"><path d="M-50-330h100l-10-30h-80z" fill="#3F4E62" stroke-width="5"/><circle cx="0" cy="-346" r="6" fill="#F2CF63" stroke="none"/></g>
+<g transform="rotate(-8 560 470)"><rect x="520" y="440" width="90" height="60" fill="#FFFFFF" stroke-width="4"/><path d="M532 458h60M532 474h50M532 488h40" stroke="#9AA7A4" stroke-width="3"/></g>
+<path d="M257 535l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M356 433l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M182 145l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1073 82l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M122 278l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1015 93l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M242 364l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M342 305l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M253 42l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M654 296l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M375 151l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M506 528l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M301 430l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M437 81l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M466 114l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M447 450l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M1121 38l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M661 455l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M905 541l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M565 110l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M611 398l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M800 522l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M977 459l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M936 84l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M293 113l-8 22" stroke="#9DB7C2" stroke-width="3"/><path d="M772 466l-8 22" stroke="#9DB7C2" stroke-width="3"/>
+</g>
+</svg>
