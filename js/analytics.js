@@ -61,7 +61,7 @@
     p.className = 'cookie-text';
     p.appendChild(document.createTextNode('We would like to use Google Analytics cookies to count visits and see which pages help. Nothing you type in the tools is included. '));
     var a = document.createElement('a');
-    a.href = (document.querySelector('a[href$="privacy.html"]') || { href: 'privacy.html' }).href;
+    a.href = (document.querySelector('a[href$="/privacy"]') || { href: '/privacy' }).href;
     a.appendChild(document.createTextNode('Privacy policy'));
     p.appendChild(a);
     var row = document.createElement('div');
