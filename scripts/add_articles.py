@@ -101,7 +101,7 @@ def main():
     r = (ROOT / 'read.html').read_text()
     marker = '<section id="articles"'
     i = r.index(marker); j = r.index('<ul class="story-grid">', i) + len('<ul class="story-grid">')
-    block = ''.join('\n' + card(a) for a in new if f'href="{a["slug"]}.html"' not in r)
+    block = ''.join('\n' + card(a) for a in new if f'href="{a["slug"]}.html"' not in r and f'href="/{a["slug"]}"' not in r)
     r = r[:j] + block + r[j:]
     (ROOT / 'read.html').write_text(r)
     # homepage: keep the newest 3 article cards
@@ -115,6 +115,7 @@ def main():
     sm = sm.replace('  <url><loc>https://lifetrackmind.com/read</loc>', add + '  <url><loc>https://lifetrackmind.com/read</loc>', 1)
     (ROOT / 'sitemap.xml').write_text(sm)
     subprocess.run([sys.executable, str(ROOT / 'scripts/make_share_images.py'), '--chrome', '/usr/bin/google-chrome'], check=True, cwd=ROOT)
+    subprocess.run([sys.executable, str(ROOT / 'scripts/seo_tidy.py')], check=True, cwd=ROOT)
     print('added', len(new))
 
 

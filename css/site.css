@@ -354,3 +354,4 @@ html{scroll-behavior:smooth}
 /* Tales */
 .story-fig.sq{max-width:420px;margin-left:auto;margin-right:auto;background:#211A16}
 .story-credit{margin:6px 0 0;font-size:15px;color:#4B625F;font-style:italic}
+.tool-guide{display:flex;flex-direction:column;gap:14px;max-width:680px}.tool-guide h2{margin-top:12px}
