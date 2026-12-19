@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A person frozen in front of a huge task list, then a small card with one ticked two-minute step">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="500" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F3EFE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="120" y="180" width="300" height="380" rx="14" fill="#FFFFFF"/><path d="M150 230h240M150 280h200M150 330h230M150 380h180M150 430h220M150 480h160" stroke="#9AA7A4" stroke-width="6"/>
+<text x="270" y="160" text-anchor="middle" font-family="Manrope, sans-serif" font-size="30" font-weight="800" fill="#B8872A" stroke="none">BIG TASK</text>
+<g transform="translate(520 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#D8CDBA"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -262c8-8 22-8 30 0"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<path d="M640 420C720.0 370 720.0 380 800 430" stroke="#B8872A" stroke-width="5" stroke-dasharray="6 14"/><path d="M784 412l16 18-24 8" stroke="#B8872A" stroke-width="5"/>
+<rect x="860" y="380" width="200" height="150" rx="12" fill="#FFFFFF"/><rect x="884" y="414" width="30" height="30" rx="6"/><path d="M890 426l10 12 18-22" stroke="#0F4C4A" stroke-width="5"/><path d="M930 430h100" stroke="#9DB3AC" stroke-width="6"/>
+<text x="960" y="500" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="700" fill="#0F4C4A" stroke="none">2 minutes</text>
+<g transform="translate(1090 360) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>

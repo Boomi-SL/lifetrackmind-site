@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A person feeling low indoors on a grey day, then the same person in a scarf walking happily in winter sunshine">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="528" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#E3E7EC" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="80" y="160" width="400" height="490" fill="#D2D8DF"/><path d="M120 200h140v140H120z" fill="#B9C3CE"/><circle cx="200" cy="250" r="26" fill="#FFFFFF" stroke="#9AA7A4"/>
+<g transform="translate(330 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#9AA7A4"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -262c8-8 22-8 30 0"/><path d="M-44 -228Q-42.0 -164.0 -40 -100"/><path d="M44 -228Q42.0 -164.0 40 -100"/></g>
+<path d="M500 400C580.0 350 580.0 360 660 410" stroke="#B8872A" stroke-width="5" stroke-dasharray="6 14"/><path d="M644 392l16 18-24 8" stroke="#B8872A" stroke-width="5"/>
+<circle cx="980" cy="200" r="70" fill="#F6E3B8" stroke="#B8872A" stroke-width="5"/><path d="M1066 200L1090 200" stroke="#B8872A" stroke-width="5"/><path d="M894 200L870 200" stroke="#B8872A" stroke-width="5"/><path d="M980 286L980 310" stroke="#B8872A" stroke-width="5"/><path d="M980 114L980 90" stroke="#B8872A" stroke-width="5"/><path d="M1040 260L1057 277" stroke="#B8872A" stroke-width="5"/><path d="M920 260L903 277" stroke="#B8872A" stroke-width="5"/><path d="M1040 140L1057 123" stroke="#B8872A" stroke-width="5"/><path d="M920 140L903 123" stroke="#B8872A" stroke-width="5"/>
+<g transform="translate(860 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C96F53"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q52.0 -179.0 80 -140"/><path d="M-44 -228Q-57.0 -174.0 -70 -120"/></g>
+<path d="M800 400h120" stroke="#F2CF63" stroke-width="16"/>
+<path d="M1080 650v-120M1050 560l30-30 30 30M1040 600l40-40 40 40" stroke="#7E9C70" stroke-width="6"/>
+</g>
+</svg>

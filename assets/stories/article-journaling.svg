@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A calm person writing in an open notebook with a pen, a small worry cloud shrinking above their head">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="521" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F6F0E2" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<path d="M560 300h280v300H560z" fill="#FFFFFF"/><path d="M700 300v300" stroke="#9AA7A4"/><path d="M590 350h90M590 390h80M590 430h95M590 470h70M730 350h90M730 390h70M730 430h85" stroke="#9DB3AC" stroke-width="5"/>
+<path d="M880 280l-120 170" stroke="#B8872A" stroke-width="10"/><path d="M760 450l-6 22 18-12" fill="#B8872A"/>
+<g transform="translate(340 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q127.0 -184.0 230 -150"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<path d="M330 260c-30-40-80-30-80 10s50 40 80 20" fill="#FFFFFF" stroke="#9AA7A4"/>
+<g transform="translate(290 280) scale(0.5 0.5)"><path d="M-18 -30c0-28 38-32 38-4c0 20-20 18-20 38M0 34v2" stroke="#9AA7A4" stroke-width="6"/></g>
+<g transform="translate(960 240) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(500 200) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>

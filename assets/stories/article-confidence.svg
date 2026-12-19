@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A small unsure person on a low step and a confident person cheering at the top of four steps">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="514" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#EFF2EE" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="160" y="600" width="150" height="50" fill="#E5DCC8"/>
+<g transform="translate(235 570) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<rect x="310" y="550" width="150" height="100" fill="#D8CDBA"/>
+<g transform="translate(385 520) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<rect x="460" y="500" width="150" height="150" fill="#C9D9D2"/>
+<g transform="translate(535 470) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<rect x="610" y="450" width="150" height="200" fill="#B8CCC4"/>
+<g transform="translate(685 420) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(840 450) scale(0.9 0.9)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#F2CF63"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-52.0 -264.0 -60 -300"/><path d="M44 -228Q52.0 -264.0 60 -300"/></g>
+<path d="M760 450h170v200"/>
+<g transform="translate(300 550) scale(0.6 0.6)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#D8CDBA"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M2 -264h26"/><path d="M-44 -228Q-60.0 -180.0 -40 -150"/><path d="M44 -228Q60.0 -180.0 40 -150"/></g>
+<text x="1050" y="220" text-anchor="middle" font-family="Manrope, sans-serif" font-size="30" font-weight="800" fill="#B8872A" stroke="none">I did it</text>
+</g>
+</svg>
