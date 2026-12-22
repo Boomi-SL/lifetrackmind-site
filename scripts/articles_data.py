@@ -2,7 +2,7 @@
 B3 = 'https://www.amazon.com/dp/B0HG3ZWFQ1?linkCode=ll2&amp;tag=boomi1956-20&amp;linkId=b04647ad0accc18b401533f4eca2bb70&amp;ref_=as_li_ss_tl'
 D = '2026-12-19'
 
-ARTICLES = [
+ARTICLES_2026_12_19 = [
  dict(slug='article-how-to-stop-procrastinating', art='article-procrastination', group='Life', date=D,
   title='How to stop procrastinating (when you know you should start)',
   sub='Procrastination is not laziness or bad time management. It is usually a way to escape a feeling, and that changes how you fix it.',
@@ -234,4 +234,138 @@ ARTICLES = [
            ('Seasonal affective disorder: symptoms', 'NHS', 'https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/symptoms/'),
            ('Seasonal affective disorder: treatment', 'NHS', 'https://www.nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad/treatment'),
            ('988 Suicide & Crisis Lifeline FAQs', 'SAMHSA', 'https://www.samhsa.gov/mental-health/988/faqs')]),
+]
+
+
+# ---- 2026-12-22 batch (add_articles.py adds whatever is in ARTICLES) ----
+D2 = '2026-12-22'
+ARTICLES = [
+ dict(slug='article-how-to-build-self-discipline', art='article-discipline', group='Life', date=D2,
+  title='How to build self-discipline (without being hard on yourself)',
+  sub='Self-discipline is not about forcing yourself through every temptation. People who seem disciplined usually set up their lives so they need less willpower.',
+  card='What research says about people with strong self-control, and seven practical ways to make good choices easier.',
+  seo=('How to Build Self-Discipline: 7 Ways Beyond Willpower',
+       'People with strong self-discipline resist less, not more. What research shows about self-control, plus seven practical ways to build yours this year.'),
+  pick=['atomic-habits', 'phone-lock-box'],
+  body=f'''<p>You decide that this year will be different. You will get up early, eat better, exercise, stay off your phone. For a week or two it works. Then one tired evening, the old habits win, and you tell yourself you just do not have enough discipline.</p>
+<p>The research suggests something kinder, and more useful.</p>
+
+<h2>Disciplined people resist less, not more</h2>
+<p>In a well-known study, psychologist Wilhelm Hofmann and colleagues asked 205 adults to report their desires and temptations several times a day for a week. People who scored high on self-control did not spend their days heroically fighting temptation. They actually reported fewer conflicts and made fewer attempts to resist. Their lives seemed set up so that temptation came up less often.</p>
+<p>The same study found that the more often people had resisted a desire earlier in the day, the more likely they were to give in to the next one. Relying on willpower all day is hard for everyone.</p>
+<p class="story-pull">Discipline is less about a strong will and more about a smart setup.</p>
+
+<h2>Seven ways to build self-discipline</h2>
+<ol>
+<li><strong>Change your surroundings first.</strong> Put the phone in another room, keep snacks out of sight, leave your gym bag by the door. Every bit of distance from a temptation is one less fight.</li>
+<li><strong>Decide in advance.</strong> Make simple “if–then” plans: “If it is 7 a.m., then I put on my walking shoes.” A decision made earlier does not have to be made again when you are tired.</li>
+<li><strong>Start smaller than you think.</strong> Five push-ups, one page, ten minutes. A small habit you repeat beats a big plan you quit.</li>
+<li><strong>Attach it to something you already do.</strong> After you pour your morning coffee, write your top task for the day. An existing routine is a ready-made reminder.</li>
+<li><strong>Give it time.</strong> Research led by Phillippa Lally at UCL found that new daily habits took 66 days on average to become automatic, with a wide range from 18 to 254 days. If it still feels like effort after three weeks, nothing is wrong with you.</li>
+<li><strong>Do not let one slip become a stop.</strong> The same habit research found that missing a single day made little difference in the long run. What matters is starting again the next day, not starting over next Monday.</li>
+<li><strong>Look after the basics.</strong> Sleep, food and rest all affect how much you can handle. Being exhausted makes every choice harder, so sometimes the most disciplined move is going to bed on time.</li>
+</ol>
+
+{{PICK}}
+
+<h2>When you keep starting over</h2>
+<p>If you keep restarting the same goal, the problem is usually not a lack of discipline. It is the cycle of a big start, a slip, guilt, and a long wait for a “fresh start.” Our illustrated guide <a href="{B3}" target="_blank" rel="sponsored noopener"><em>When You Keep Starting Over</em></a> is about breaking that cycle with small, quick restarts.</p>
+
+<h2>Keep going</h2>
+<ul>
+<li><a href="article-how-to-stop-procrastinating.html">How to stop procrastinating</a></li>
+<li><a href="article-how-to-keep-new-years-resolutions.html">How to keep your New Year’s resolutions</a></li>
+<li><a href="printables.html">Free printable: Habit restart tracker</a></li>
+</ul>''',
+  sources=[('Everyday temptations: an experience sampling study of desire, conflict, and self-control (Hofmann et al., 2012)', 'Journal of Personality and Social Psychology, via PubMed', 'https://pubmed.ncbi.nlm.nih.gov/22149456/'),
+           ('Study finds lure of entertainment, work hard for people to resist', 'University of Chicago News', 'https://news.uchicago.edu/story/study-finds-lure-entertainment-work-hard-people-resist'),
+           ('How long does it take to form a habit?', 'UCL News', 'https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit'),
+           ('How to form a habit', 'British Psychological Society Research Digest', 'https://bps.org.uk/research-digest/how-form-habit')]),
+
+ dict(slug='article-how-to-stop-worrying', art='article-worrying', group='Mind and health', date=D2,
+  title='How to stop worrying so much: a simple plan for an anxious mind',
+  sub='Worry tries to protect you from the future, but most of what it warns you about never happens. Here is how to give it less of your day.',
+  card='What a Penn State study found about how often worries come true, and six steps to worry less, including “worry time.”',
+  seo=('How to Stop Worrying So Much: 6 Steps That Actually Help',
+       'Most worries never come true, a Penn State study found. Six practical steps to worry less, including the NHS “worry time” technique.'),
+  pick=['the-worry-trick', 'plain-notebook'],
+  body='''<p>What if I said the wrong thing? What if the test results are bad? What if I lose my job? Worry often arrives as a chain of “what ifs” that feels urgent, even when nothing is actually happening right now.</p>
+<p>Some worry is useful. It reminds you to pay a bill or prepare for a meeting. The trouble starts when it fills your whole day, follows you to bed and does not lead to anything you can actually do.</p>
+
+<h2>Most worries do not come true</h2>
+<p>In a 2019 study, Penn State researchers Lucas LaFreniere and Michelle Newman asked people with generalized anxiety disorder to write down their worries for ten days and later check whether they had happened. About 91 percent of the worries did not come true. When something did happen, the result was often better than the person had expected.</p>
+<p>That does not make worry silly. It just means your worried mind is not a reliable fortune teller.</p>
+<p class="story-pull">Worry feels like preparing. Most of the time, it is only rehearsing pain that never comes.</p>
+
+<h2>Six steps to worry less</h2>
+<ol>
+<li><strong>Write your worries down.</strong> The NHS suggests getting worries out of your head and onto paper or a notes app. Written down, they are easier to look at one by one, and they stop circling.</li>
+<li><strong>Set a daily “worry time.”</strong> Choose a short, fixed time, about 10 to 15 minutes. When a worry pops up during the day, note it and tell yourself, “I will think about this at worry time.” Many people find that by then, some worries feel smaller.</li>
+<li><strong>Sort each worry.</strong> Ask: is this a real problem I can act on, or a “what if” I cannot control? If you can act, pick one small next step. If you cannot, practice letting it rest. Our <a href="brain-dump.html">brain dump tool</a> helps with this sorting.</li>
+<li><strong>Check the evidence.</strong> For a big worry, ask: what actually happened the last time I worried about this? You may find a long list of “what ifs” that never arrived.</li>
+<li><strong>Come back to the present.</strong> Worry lives in the future. Your senses live in the present. Try the <a href="sessions.html">5-4-3-2-1 grounding exercise</a> or <a href="breathe.html">a minute of slow breathing</a>.</li>
+<li><strong>Move your body.</strong> A short walk can interrupt a worry loop and use up some of the tense energy that comes with it.</li>
+</ol>
+
+{PICK}
+
+<h2>When worry is more than worry</h2>
+<p>If you worry most days for months, find it very hard to stop, or notice symptoms like trouble sleeping, a tense body or feeling on edge all the time, talk to a doctor. Ongoing worry like this can be a sign of an anxiety disorder, and talking therapies such as CBT are known to help.</p>
+
+<h2>Keep going</h2>
+<ul>
+<li><a href="lesson-4-a-worry-window.html">Free lesson: A worry window</a></li>
+<li><a href="article-how-to-stop-overthinking.html">How to stop overthinking</a></li>
+<li><a href="article-racing-mind-at-night.html">Why your mind races at night</a></li>
+</ul>''',
+  sources=[('Exposing worry’s deceit: percentage of untrue worries in generalized anxiety disorder treatment (LaFreniere and Newman, 2020)', 'Behavior Therapy, summarized in Psychology Today', 'https://psychologytoday.com/au/blog/think-act-be/201907/how-often-do-your-worries-actually-come-true'),
+           ('Tackling your worries', 'NHS Every Mind Matters', 'https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries'),
+           ('Generalised anxiety disorder in adults', 'NHS', 'https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/')]),
+
+ dict(slug='article-how-to-deal-with-loneliness', art='article-loneliness', group='Mind and health', date=D2,
+  title='How to deal with loneliness: small ways to feel more connected',
+  sub='Loneliness is common, especially around the holidays and in winter. It is a signal, like hunger, that you need connection, not a sign that something is wrong with you.',
+  card='Why loneliness is so common, the three kinds the NHS describes, and seven small ways to feel less alone.',
+  seo=('How to Deal With Loneliness: 7 Small Ways to Feel Connected',
+       'Feeling lonely is common and nothing to be ashamed of. The types of loneliness, why it matters, and seven small, practical ways to feel more connected.'),
+  pick=['self-compassion', 'jigsaw-puzzle'],
+  body='''<p>You can feel lonely in an empty apartment. You can also feel lonely at a busy family dinner, or scrolling through photos of friends who seem to be having more fun. Loneliness is less about how many people are around you and more about whether you feel connected to them.</p>
+<p>If you feel this way, you are far from alone. In 2023, the U.S. Surgeon General issued an advisory calling loneliness and isolation an epidemic, noting that about half of U.S. adults reported measurable levels of loneliness.</p>
+
+<h2>Three kinds of loneliness</h2>
+<p>The NHS describes three common types. Knowing which one you feel can help you choose what to do next.</p>
+<ul>
+<li><strong>Emotional loneliness:</strong> missing a close bond, like a best friend or partner to confide in.</li>
+<li><strong>Social loneliness:</strong> missing a wider circle of people to spend time with or share interests.</li>
+<li><strong>Existential loneliness:</strong> feeling alone even in a room full of people you know.</li>
+</ul>
+<p>Some people feel lonely now and then, perhaps on Sundays or around Christmas. Others feel it most of the time. Both are real, and both can change.</p>
+<p class="story-pull">Loneliness is not a flaw. It is a signal that you need connection, just like hunger is a signal that you need food.</p>
+
+<h2>Seven small ways to feel more connected</h2>
+<ol>
+<li><strong>Send one message today.</strong> Reach out to someone you have not talked to in a while. “Saw this and thought of you” is enough. Most people are glad to hear from you.</li>
+<li><strong>Choose a call over a text.</strong> Hearing a familiar voice or seeing a face on a video call often feels more connecting than typing.</li>
+<li><strong>Join something regular.</strong> A class, club, choir, sports team or faith group gives you the same faces each week. Friendships usually grow from repeated, easy contact.</li>
+<li><strong>Help someone else.</strong> Volunteering builds connection and a sense of purpose at the same time.</li>
+<li><strong>Talk to people you already pass.</strong> A short chat with a neighbor, barista or coworker counts. Small moments of contact add up.</li>
+<li><strong>Notice how social media makes you feel.</strong> If scrolling leaves you feeling more left out, try spending some of that time messaging one real person instead.</li>
+<li><strong>Be kind to yourself about it.</strong> Loneliness can make us expect rejection and pull back. Remind yourself that wanting connection is human, and that one small step is enough for today.</li>
+</ol>
+
+{PICK}
+
+<h2>When to get support</h2>
+<p>If loneliness lasts a long time or comes with low mood, hopelessness or trouble sleeping, talk to a doctor or a counselor. In the U.S., you can call or text 988. In the UK and Ireland, you can call Samaritans on 116 123. In Australia, you can call Lifeline on 13 11 14. If you are in danger, call your local emergency number.</p>
+
+<h2>Keep going</h2>
+<ul>
+<li><a href="article-winter-blues.html">Winter blues: 7 ways to lift your mood</a></li>
+<li><a href="article-how-to-manage-holiday-stress.html">How to manage holiday stress</a></li>
+<li><a href="article-stop-comparing-yourself.html">How to stop comparing yourself to others</a></li>
+</ul>''',
+  sources=[('Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General’s Advisory (2023)', 'U.S. Department of Health and Human Services', 'https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf'),
+           ('Dealing with loneliness', 'NHS Every Mind Matters', 'https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/'),
+           ('Feeling lonely', 'NHS', 'https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/feeling-lonely/'),
+           ('Loneliness help and advice', 'Mental Health Foundation', 'https://www.mentalhealth.org.uk/explore-mental-health/loneliness/help-and-advice')]),
 ]

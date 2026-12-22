@@ -126,6 +126,49 @@ def drawings():
     b.append(f'<path d="M800 {F - 250}h120" stroke="{YEL}" stroke-width="16"/>')
     b.append(f'<path d="M1080 {F}v-120M1050 {F - 90}l30-30 30 30M1040 {F - 50}l40-40 40 40" stroke="#7E9C70" stroke-width="6"/>')
     P['article-winter-blues'] = ('A person feeling low indoors on a grey day, then the same person in a scarf walking happily in winter sunshine', b)
+    # self-discipline: tempting phone locked away, calendar of small ticks
+    b = bg('#F1EFE6')
+    b.append(f'<rect x="130" y="420" width="180" height="140" rx="10" fill="#D8CDBA"/><path d="M130 460h180" /><rect x="200" y="380" width="40" height="40" rx="8" fill="none"/>')
+    b.append(f'<rect x="185" y="470" width="70" height="80" rx="10" fill="#FFFFFF"/><circle cx="220" cy="535" r="5" fill="{INK}"/>')
+    b.append(text(220, 360, 'later', 26, GREY, 700))
+    b.append(person(440, F, 'smile', '#B8CCC4', arms=[(SH_R, SH_Y, 130, -200, -10), (SH_L, SH_Y, -60, -110, 0)]))
+    b.append(arrow(560, 300, 700, 300))
+    b.append(f'<rect x="740" y="200" width="360" height="330" rx="14" fill="#FFFFFF"/><rect x="740" y="200" width="360" height="56" rx="14" fill="{TEAL}"/>')
+    for r in range(3):
+        for c in range(5):
+            x, y = 770 + c * 64, 290 + r * 74
+            b.append(f'<rect x="{x}" y="{y}" width="46" height="46" rx="8"/>')
+            if r * 5 + c < 11:
+                b.append(f'<path d="M{x + 10} {y + 24}l10 12 18-22" stroke="{GOLD}" stroke-width="6"/>')
+    b.append(sparkle(1120, 170, .7))
+    P['article-discipline'] = ('A phone tucked away in a box marked later, and a happy person ticking off small daily wins on a calendar', b)
+
+    # worrying: many what-if clouds, then one notebook at worry time
+    b = bg('#EEF0F2')
+    b.append(person(300, F, 'sad', '#9AA7A4', arms=[(SH_L, SH_Y, -60, -110, 0), (SH_R, SH_Y, 60, -110, 0)]))
+    for (x, y, w) in ((150, 150, 150), (330, 100, 170), (470, 200, 140)):
+        b.append(f'<path d="M{x} {y}c0-40 {w * .5} -50 {w * .7} -20c30-30 {w * .6} -10 {w * .5} 30c40 10 20 60-20 50h-{w * .9}c-40 0-50-50-10-60z" fill="#FFFFFF" stroke="{GREY}"/>')
+    b.append(text(240, 160, 'what if?', 24, GREY, 700)); b.append(text(430, 110, 'what if?', 24, GREY, 700)); b.append(text(555, 210, 'what if?', 22, GREY, 700))
+    b.append(arrow(600, 420, 740, 430))
+    b.append(f'<rect x="780" y="330" width="220" height="250" rx="10" fill="#FFFFFF"/><path d="M810 400h160M810 440h140M810 480h150M810 520h120" stroke="#9DB3AC" stroke-width="6"/>')
+    b.append(text(890, 370, 'worry time', 26, TEAL, 800))
+    b.append(f'<circle cx="1080" cy="260" r="62" fill="{SUN}" stroke="{GOLD}" stroke-width="5"/><path d="M1080 260v-38M1080 260l26 14" stroke="{GOLD}" stroke-width="6"/>')
+    b.append(sparkle(1110, 420, .6))
+    P['article-worrying'] = ('A worried person under three what-if clouds, then a single notebook labeled worry time beside a calm clock', b)
+
+    # loneliness: alone with a phone, then two friends talking on a bench
+    b = bg('#F3EDE6')
+    b.append(person(230, F, 'sad', NAVY, arms=[(SH_R, SH_Y, 70, -170, -10), (SH_L, SH_Y, -50, -110, 0)]))
+    b.append(f'<rect x="292" y="400" width="44" height="74" rx="8" fill="#FFFFFF"/>')
+    b.append(f'<path d="M314 360c-12-16-36-4-22 14l22 20 22-20c14-18-10-30-22-14z" fill="{PINK}"/>')
+    b.append(arrow(400, 420, 560, 430))
+    b.append(f'<path d="M640 520h430M670 520v130M1040 520v130M650 470h410" stroke-width="10" stroke="#B08A5A"/>')
+    b.append(person(760, 600, 'smile', '#C96F53', s=.9, arms=[(SH_R, SH_Y, 90, -170, -10), (SH_L, SH_Y, -60, -110, 0)]))
+    b.append(person(950, 600, 'smile', YEL, s=.9, arms=[(SH_L, SH_Y, -90, -170, 10), (SH_R, SH_Y, 60, -110, 0)]))
+    b.append(f'<path d="M800 170c40-50 200-40 210 10-10 44-120 56-170 30l-30 24 8-30c-26-10-30-24-18-34z" fill="#FFFFFF"/>')
+    b.append(text(905, 205, 'How are you?', 24, TEAL, 700))
+    b.append(sparkle(1110, 330, .6)); b.append(sparkle(600, 250, .5))
+    P['article-loneliness'] = ('A lonely person holding a phone, then two friends smiling and talking together on a park bench', b)
     return P
 
 
