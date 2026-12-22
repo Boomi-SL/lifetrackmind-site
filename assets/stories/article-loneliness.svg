@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A lonely person holding a phone, then two friends smiling and talking together on a park bench">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="549" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F3EDE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<g transform="translate(230 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#5D6F86"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -262c8-8 22-8 30 0"/><path d="M44 -228Q47.0 -194.0 70 -170"/><path d="M-44 -228Q-47.0 -169.0 -50 -110"/></g>
+<rect x="292" y="400" width="44" height="74" rx="8" fill="#FFFFFF"/>
+<path d="M314 360c-12-16-36-4-22 14l22 20 22-20c14-18-10-30-22-14z" fill="#E9B7B0"/>
+<path d="M400 420C480.0 370 480.0 380 560 430" stroke="#B8872A" stroke-width="5" stroke-dasharray="6 14"/><path d="M544 412l16 18-24 8" stroke="#B8872A" stroke-width="5"/>
+<path d="M640 520h430M670 520v130M1040 520v130M650 470h410" stroke-width="10" stroke="#B08A5A"/>
+<g transform="translate(760 600) scale(0.9 0.9)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C96F53"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q57.0 -194.0 90 -170"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(950 600) scale(0.9 0.9)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#F2CF63"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-57.0 -194.0 -90 -170"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<path d="M800 170c40-50 200-40 210 10-10 44-120 56-170 30l-30 24 8-30c-26-10-30-24-18-34z" fill="#FFFFFF"/>
+<text x="905" y="205" text-anchor="middle" font-family="Manrope, sans-serif" font-size="24" font-weight="700" fill="#0F4C4A" stroke="none">How are you?</text>
+<g transform="translate(1110 330) scale(0.6 0.6)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(600 250) scale(0.5 0.5)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A phone tucked away in a box marked later, and a happy person ticking off small daily wins on a calendar">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="535" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F1EFE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect x="130" y="420" width="180" height="140" rx="10" fill="#D8CDBA"/><path d="M130 460h180" /><rect x="200" y="380" width="40" height="40" rx="8" fill="none"/>
+<rect x="185" y="470" width="70" height="80" rx="10" fill="#FFFFFF"/><circle cx="220" cy="535" r="5" fill="#12302E"/>
+<text x="220" y="360" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="700" fill="#9AA7A4" stroke="none">later</text>
+<g transform="translate(440 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#B8CCC4"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q77.0 -209.0 130 -200"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<path d="M560 300C630.0 250 630.0 250 700 300" stroke="#B8872A" stroke-width="5" stroke-dasharray="6 14"/><path d="M684 282l16 18-24 8" stroke="#B8872A" stroke-width="5"/>
+<rect x="740" y="200" width="360" height="330" rx="14" fill="#FFFFFF"/><rect x="740" y="200" width="360" height="56" rx="14" fill="#0F4C4A"/>
+<rect x="770" y="290" width="46" height="46" rx="8"/>
+<path d="M780 314l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="834" y="290" width="46" height="46" rx="8"/>
+<path d="M844 314l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="898" y="290" width="46" height="46" rx="8"/>
+<path d="M908 314l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="962" y="290" width="46" height="46" rx="8"/>
+<path d="M972 314l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="1026" y="290" width="46" height="46" rx="8"/>
+<path d="M1036 314l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="770" y="364" width="46" height="46" rx="8"/>
+<path d="M780 388l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="834" y="364" width="46" height="46" rx="8"/>
+<path d="M844 388l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="898" y="364" width="46" height="46" rx="8"/>
+<path d="M908 388l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="962" y="364" width="46" height="46" rx="8"/>
+<path d="M972 388l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="1026" y="364" width="46" height="46" rx="8"/>
+<path d="M1036 388l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="770" y="438" width="46" height="46" rx="8"/>
+<path d="M780 462l10 12 18-22" stroke="#B8872A" stroke-width="6"/>
+<rect x="834" y="438" width="46" height="46" rx="8"/>
+<rect x="898" y="438" width="46" height="46" rx="8"/>
+<rect x="962" y="438" width="46" height="46" rx="8"/>
+<rect x="1026" y="438" width="46" height="46" rx="8"/>
+<g transform="translate(1120 170) scale(0.7 0.7)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>
