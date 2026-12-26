@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="A cut-away view of the mud dome, with thick walls, ice blocks stored deep underground and warm air escaping at the top">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="302" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F3EFE6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<path d="M0 560h1200v200H0z" fill="#D9C29A" stroke="none"/>
+<path d="M370 560C370 420 500 170 600 120C700 170 830 420 830 560Z" fill="#C9A574"/>
+<path d="M440 560C440 440 540 240 600 200C660 240 760 440 760 560Z" fill="#FAF3E6"/>
+<path d="M440 560v150h320V560" fill="#EADDC4"/>
+<rect x="462" y="600" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="534" y="600" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="606" y="600" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="678" y="600" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="462" y="634" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="534" y="634" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="606" y="634" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="678" y="634" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="462" y="668" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="534" y="668" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="606" y="668" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<rect x="678" y="668" width="64" height="30" rx="4" fill="#DCEFF5" stroke-width="3"/>
+<path d="M600 440c-14-30 14-50 0-80M640 460c-14-30 14-50 0-80M560 460c-14-30 14-50 0-80" stroke="#D9826A" stroke-width="5"/>
+<path d="M600 110v-60M580 70l20-20 20 20" stroke="#D9826A" stroke-width="5"/>
+<text x="230" y="300" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="800" fill="#0F4C4A" stroke="none">thick sarooj walls</text><path d="M300 320c40 30 70 60 110 90" stroke="#0F4C4A" stroke-width="4"/>
+<text x="990" y="230" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="800" fill="#B5543C" stroke="none">warm air rises out</text><path d="M900 250c-80 0-160-40-250-120" stroke="#B5543C" stroke-width="4"/>
+<text x="1000" y="650" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="800" fill="#0F4C4A" stroke="none">ice stays deep</text><path d="M890 650h-110" stroke="#0F4C4A" stroke-width="4"/>
+</g>
+</svg>

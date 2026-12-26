@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="On a cold winter night under the stars, water freezes in a long shallow pool beside a tall shade wall">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="301" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#DDE5EC" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<rect width="1200" height="380" fill="#24405A" stroke="none"/>
+<path d="M120 72v16M112 80h16" stroke="#F6E3B8" stroke-width="4"/><path d="M260 142v16M252 150h16" stroke="#F6E3B8" stroke-width="4"/><path d="M420 52v16M412 60h16" stroke="#F6E3B8" stroke-width="4"/><path d="M700 102v16M692 110h16" stroke="#F6E3B8" stroke-width="4"/><path d="M880 52v16M872 60h16" stroke="#F6E3B8" stroke-width="4"/><path d="M1120 132v16M1112 140h16" stroke="#F6E3B8" stroke-width="4"/><path d="M560 192v16M552 200h16" stroke="#F6E3B8" stroke-width="4"/>
+<path d="M1010 90a50 50 0 1 0 40 80a40 40 0 1 1-40-80z" fill="#F6E3B8" stroke="#F6E3B8"/>
+<path d="M0 380h1200v380H0z" fill="#D9C9A8" stroke="none"/>
+<path d="M180 650L230 230H970L1020 650Z" fill="#C9A574"/><path d="M215 330h770M200 430h800M190 530h820" stroke="#A9824F" stroke-width="4"/>
+<text x="600" y="300" text-anchor="middle" font-family="Manrope, sans-serif" font-size="34" font-weight="800" fill="#FAF3E6" stroke="none">shade wall</text>
+<path d="M120 654h960l-30 50H150z" fill="#DCEFF5"/>
+<path d="M300 670l30 14M560 668l24 16M820 670l30 14" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M10 674c40-6 70-6 110-4" stroke="#7FB7CC" stroke-width="12"/>
+<text x="600" y="742" text-anchor="middle" font-family="Manrope, sans-serif" font-size="26" font-weight="800" fill="#0F4C4A" stroke="none">shallow ice pool: a thin layer, night after night</text>
+<g transform="translate(1100 600) scale(0.6 0.6)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#FFFFFF" stroke-width="4"/></g>
+</g>
+</svg>
