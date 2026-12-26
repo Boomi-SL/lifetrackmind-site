@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="On a hot summer day, happy villagers share bowls of icy dessert beside the dome">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="303" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></defs>
+<rect width="1200" height="760" fill="#FAF7EF"/>
+<g filter="url(#w)" fill="none" stroke="#12302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="760" fill="#F7ECD6" stroke="none"/>
+<ellipse cx="600" cy="650" rx="470" ry="30" fill="#E4ECE6" stroke="none"/>
+<path d="M90 650c220-8 440 6 660-2s250 4 360 0"/>
+<circle cx="160" cy="120" r="70" fill="#F6E3B8" stroke="#B8872A" stroke-width="5"/><path d="M246 120L270 120" stroke="#B8872A" stroke-width="5"/><path d="M74 120L50 120" stroke="#B8872A" stroke-width="5"/><path d="M160 206L160 230" stroke="#B8872A" stroke-width="5"/><path d="M160 34L160 10" stroke="#B8872A" stroke-width="5"/><path d="M220 180L237 197" stroke="#B8872A" stroke-width="5"/><path d="M100 180L83 197" stroke="#B8872A" stroke-width="5"/><path d="M220 60L237 43" stroke="#B8872A" stroke-width="5"/><path d="M100 60L83 43" stroke="#B8872A" stroke-width="5"/>
+<path d="M0 580c300-30 700-30 1200 0v180H0z" fill="#E9D3A8" stroke="none"/>
+<g transform="translate(1000 650) scale(0.8 0.8)"><path d="M-170 0C-170-120-60-330 0-360C60-330 170-120 170 0Z" fill="#C9A574"/><path d="M-164 -60h328" stroke="#A9824F" stroke-width="4"/><path d="M-138 -120h276" stroke="#A9824F" stroke-width="4"/><path d="M-112 -180h224" stroke="#A9824F" stroke-width="4"/><path d="M-74 -240h148" stroke="#A9824F" stroke-width="4"/><path d="M-48 -300h96" stroke="#A9824F" stroke-width="4"/><path d="M-30 0v-60c0-30 60-30 60 0v60" fill="#6E5534"/></g>
+<g transform="translate(380 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#C96F53"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M44 -228Q57.0 -259.0 90 -300"/><path d="M-44 -228Q-52.0 -169.0 -60 -110"/></g>
+<g transform="translate(640 650) scale(1.0 1.0)"><path d="M-24 -110l-8 108M24 -110l8 108"/><path d="M-48 -240c-16 40-12 90 6 132h84c18-42 22-92 6-132z" fill="#F2CF63"/><circle cx="0" cy="-292" r="52" fill="#F3E3CF"/><path d="M-44 -310c10-40 76-44 92-6"/><circle cx="0" cy="-292" r="4" fill="#12302E"/><circle cx="30" cy="-292" r="4" fill="#12302E"/><path d="M0 -268c8 8 22 8 30 0"/><path d="M-44 -228Q-57.0 -259.0 -90 -300"/><path d="M44 -228Q52.0 -169.0 60 -110"/></g>
+<path d="M436 352h68l-10 40h-48z" fill="#FFFFFF"/><path d="M444 352c6-26 46-26 52 0" fill="#DCEFF5"/>
+<path d="M514 352h68l-10 40h-48z" fill="#FFFFFF"/><path d="M522 352c6-26 46-26 52 0" fill="#DCEFF5"/>
+<g transform="translate(510 280) scale(0.8 0.8)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+<g transform="translate(820 300) scale(0.6 0.6)"><path d="M-14 0h28M0 -14v28M-9 -9l18 18M-9 9l18-18" stroke="#B8872A" stroke-width="4"/></g>
+</g>
+</svg>
